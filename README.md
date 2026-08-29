@@ -44,14 +44,14 @@ logger::fatal("Critical error - stopping simulation");
 Add this repository as a library to your FuseSoC configuration:
 
 ```bash
-fusesoc library add --sync-type git --global midi-cores https://github.com/midimaster21b/rtl-core-library.git
+fusesoc library add --sync-type git --global midi-cores https://github.com/midisenpai/rtl-core-library.git
 ```
 
 Then include it as a dependency in your core file:
 
 ```yaml
 dependencies:
-  - midimaster21b:utils:sv_logger
+  - midisenpai:utils:sv_logger
 ```
 
 ### Manual Integration
@@ -132,7 +132,7 @@ The included smoke test demonstrates all logger functionality:
 
 ```bash
 # Using FuseSoC
-fusesoc run --target=sim midimaster21b::sv_logger
+fusesoc run --target=sim midisenpai::sv_logger
 
 # Using your preferred simulator directly
 vlog src/rtl/sv_logger.sv src/tb/sv_logger_smoke_tb.sv
@@ -150,7 +150,7 @@ While this logger works standalone and is ideal for:
 
 ## Contributing
 
-This logger is part of my [RTL Core Library](https://github.com/midimaster21b/rtl-core-library). Contributions, bug reports, and feature requests are welcome!
+This logger is part of my [RTL Core Library](https://github.com/midisenpai/rtl-core-library). Contributions, bug reports, and feature requests are welcome!
 
 ## License
 
@@ -158,7 +158,7 @@ This logger is part of my [RTL Core Library](https://github.com/midimaster21b/rt
 
 ## Related Projects
 
-- [RTL Core Library](https://github.com/midimaster21b/rtl-core-library) - Collection of reusable RTL components
+- [RTL Core Library](https://github.com/midisenpai/rtl-core-library) - Collection of reusable RTL components
 - [FuseSoC](https://github.com/olofk/fusesoc) - Package manager and build tool for HDL projects
 
 ---

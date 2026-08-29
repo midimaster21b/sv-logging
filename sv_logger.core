@@ -1,5 +1,5 @@
 CAPI=2:
-name: midimaster21b:utils:sv_logger:0.1.0
+name: midisenpai:utils:sv_logger:0.1.0
 description: A basic SystemVerilog logger
 
 filesets:
